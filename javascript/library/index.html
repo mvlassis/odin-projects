@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+  </head>
+  <body>
+	<div id="container"></div>
+	<div class="buttons">
+	  <button command="show-modal" commandfor="book-dialog" id="new">New book</button>
+	  <dialog id="book-dialog">
+		<p>Enter information to create a new book</p>
+		<form method="POST">
+		    <label for="book_name">Book name:</label>
+			<input type="text" id="book_name">
+			<label for="author">Author:</label>
+			<input type="text" id="author">
+			<button id="close-button" value="cancel" formmethod="dialog">Cancel</button>
+			<button id="submit-button" type="submit">Submit</button>
+		</form>
+	  </dialog>
+	</div>
+  </body>
+</html>
