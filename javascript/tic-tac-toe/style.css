@@ -1,0 +1,31 @@
+:root {
+  --box-color: lightblue;
+  --box-hover-color: dodgerblue;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+}
+
+#main {
+  display: grid;
+  grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr;
+  height: 640px;
+  width: 640px;
+  margin: 10px;
+  gap: 10px;
+}
+
+.square {
+  background-color: var(--box-color, blue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+}
+
+.square:hover {
+  background-color: var(--box-hover-color, blue);
+}
