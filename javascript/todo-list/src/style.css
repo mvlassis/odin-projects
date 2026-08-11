@@ -1,0 +1,51 @@
+/* Reset */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+/* Globals */
+
+:root {
+  --sidebar-color: #1992d4;
+  --sidebar-text-color: white;
+}
+
+ul {
+  padding: 0;
+  list-style-type: none;
+}
+
+/* Main */
+#main {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  min-height: 100vh; /* Full viewport height */
+}
+
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 50px;
+  justify-content: space-between;
+  background-color: var(--sidebar-color, blue);
+  color: var(--sidebar-text-color, white);
+}
+
+#projects {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Current project */
+#current-project {
+  display: flex;
+  flex-direction: column;
+  margin: 50px;
+}
