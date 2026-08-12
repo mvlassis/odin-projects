@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="style.css"/>
+	<script src="script.js" defer></script>
+  </head>
+  <body>
+	<form novalidate>
+	  <div class="field">
+		<label for="email">*Email</label>
+		<input type="email" id="email" name="email" required />
+		<span class="error" aria-live="polite"></span>
+	  </div>
+
+	  <div class="field">
+		<label for="country">Country</label>
+		<input type="text" id="country" name="country" />
+		<span class="error" aria-live="polite"></span>
+	  </div>
+
+	  <div class="field">
+		<label for="postal_code">Postal code</label>
+		<input type="text" id="postal_code" name="postal_code" />
+		<span class="error" aria-live="polite"></span>
+	  </div>
+
+	  <div class="field">
+		<label for="password">Password</label>
+		<input type="password" id="password" name="password" />
+		<span class="error" aria-live="polite"></span>
+	  </div>
+
+	  <div class="field">
+		<label for="confirm_password">Confirm password</label>
+		<input type="password" id="confirm_password" name="confirm_password" />
+		<span class="error" aria-live="polite"></span>
+	  </div>
+
+	  <button type="submit">Submit</button>
+	</form>
+  </body>
+</html>

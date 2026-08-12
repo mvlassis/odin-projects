@@ -1,0 +1,20 @@
+body {
+  width: 400px;
+  margin: 0 auto;
+  border: 1px solid #999999;
+}
+
+label {
+  display: inline-block;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+}
+
+.error {
+  background-color: #990000;
+  color: white;
+}
