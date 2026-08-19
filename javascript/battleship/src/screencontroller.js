@@ -128,12 +128,12 @@ export class ScreenController {
 	  }
 	  this.turn = "enemy";
       this.updateScreen(); 
-	} catch (e) {
+	} catch {
 	  this.updateStatus("You cannot attack an already attack target!");
 	}
   }
 
-  clickStart = (e) => {
+  clickStart = () => {
 	this.started = true;
 	this.updateScreen();
   }
@@ -209,11 +209,11 @@ export class ScreenController {
   }
 
   // TODO: Implement
-  beforeStartOnClick = (e) => {
+  beforeStartOnClick = () => {
 	
   }
 
-  clickEnemyTurn = (e) => {
+  clickEnemyTurn = () => {
 	let [row, column] = this.enemyPlayer.generateMove(this.friendlyPlayer.board);
 	this.updateStatus(`Enemy attacks ${row}, ${column}`);
 	let result = this.friendlyPlayer.attack(row, column);
@@ -226,7 +226,7 @@ export class ScreenController {
 	this.updateScreen();
   }
 
-  restartGame = (e) => {
+  restartGame = () => {
 	this.started = false;
 	this.friendlyPlayer.board.reset();
 	this.shipsLeft = [...MANDATORY_SHIPS];

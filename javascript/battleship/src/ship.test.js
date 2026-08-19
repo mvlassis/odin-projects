@@ -1,3 +1,5 @@
+import { beforeEach, describe, test, expect } from "@jest/globals";
+
 import { Ship } from "./ship.js";
 
 describe("Ship testing", () => {
