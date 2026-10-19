@@ -1,0 +1,92 @@
+:root {
+  --accent-blue: #0891b2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 350px;
+  background-color: var(--accent-blue, blue);
+  transform: skewY(-15deg);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+header {
+  padding: 50px;
+  min-width: 200px;
+}
+
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid black;
+}
+
+main {
+  padding: 20px 50px;
+}
+
+#projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  max-width: 200px;
+}
+
+@media (500px <= width <= 1000px) {
+  #projects {
+	grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* For mobile */
+@media (max-width: 500px) {
+  #projects {
+	grid-template-columns: 1fr;
+  }
+}
+
+.screenshot {
+  width: 200px;
+  height: 200px;
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Footer */
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 20px;
+  color: white;
+  background-color: var(--accent-blue);
+  padding: 50px;
+}
+
+@media (max-width: 1000px) {
+  footer {
+	grid-template-columns: 1fr;
+  }
+}
