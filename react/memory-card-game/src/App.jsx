@@ -61,27 +61,19 @@ function shuffled(list) {
   return [...list].sort(() => Math.random() - 0.5);
 }
 
-/**
- * Trick to only run the initialization effect once (or twice in strict mode)
- */
-let didInit = false;
-
 function App() {
   const [pokemonList, setPokemonList] = useState([]);
   const [score, setScore] = useState(0);
-  const [gameOver, setGameOver] = useState(0);
+  const [gameOver, setGameOver] = useState(false);
 
-  // Only for initialization
+  // Only when mounting
   useEffect(() => {
-    if (!didInit) {
-      didInit = true;
-      // Choose MEMORY_GAME_ITEMS items from the list
-      const randomArr = shuffled(STARTER_POKEDEX_NUMBERS).slice(
-        0,
-        MEMORY_GAME_ITEMS,
-      );
-      Promise.all(randomArr.map((id) => fetchPokemon(id))).then(setPokemonList);
-    }
+    // Choose MEMORY_GAME_ITEMS items from the list
+    const randomArr = shuffled(STARTER_POKEDEX_NUMBERS).slice(
+      0,
+      MEMORY_GAME_ITEMS,
+    );
+    Promise.all(randomArr.map((id) => fetchPokemon(id))).then(setPokemonList);
   }, []);
 
   function handleClick(name) {
